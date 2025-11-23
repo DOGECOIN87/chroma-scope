@@ -1,0 +1,7 @@
+{
+  "name": "ChromaScope",
+  "description": "A real-time video color channel analyzer extracting HSV and CMYK components.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
